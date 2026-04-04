@@ -28,7 +28,7 @@
     "pug-loader": "^2.4.0",
     "sass-loader": "^7.1.0",
     "style-loader": "^0.23.1",
-    "webpack": "^4.35.2",
+    "webpack": "^5.105.4",
     "webpack-cli": "^3.3.5",
     "webpack-dev-server": "^3.7.2"
   },
